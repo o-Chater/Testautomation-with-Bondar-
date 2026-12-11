@@ -1,0 +1,22 @@
+{
+  "name": "playwright_ui_test",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "po-test-chromium": "npx playwright test test-with-page-objects.spec --project=chromium",
+    "po-test-chromium:qa": "TEST_ENV=qa npx playwright test test-with-page-objects.spec --project=chromium",
+    "po-test-firefox": "npx playwright test test-with-page-objects.spec --project=firefox",
+    "po-test-all": "npm run po-test-chromium && npm run po-test-firefox && npm run po-test-webkit"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@faker-js/faker": "^10.6.0",
+    "@playwright/test": "^1.65.0",
+    "@types/node": "^26.6.6",
+    "dotenv": "^18.0.10"
+  }
+}
